@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Helpdesk Projesi - Prototip Geliştirme
 
 ## 📋 Proje Özeti
