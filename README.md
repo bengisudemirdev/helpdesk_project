@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Helpdesk Projesi - Prototip Geliştirme
 
 ## 📋 Proje Özeti
@@ -313,4 +314,3 @@ Backend sunucusu çalışırken, FastAPI'nin otomatik dokümantasyonuna şu adre
 ## 📄 Lisans
 
 Bu proje eğitim amaçlı geliştirilmiştir.
-
